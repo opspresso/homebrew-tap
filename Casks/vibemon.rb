@@ -1,6 +1,6 @@
 cask "vibemon" do
-  version "3.21.0"
-  sha256 "2f6f950487713a670484621de5e75c768f9a12aa37681946a25728cb5222c56f"
+  version "3.21.1"
+  sha256 "bcfc4444cc6153bb57cb6f8f5dfb23de96898a623b70e7806762e969fdbe7e96"
 
   url "https://github.com/opspresso/vibemon-app/releases/download/v#{version}/VibeMon-#{version}-arm64.dmg"
   name "VibeMon"
