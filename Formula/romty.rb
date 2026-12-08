@@ -1,25 +1,25 @@
 class Romty < Formula
   desc "Persistent terminal workspace manager"
   homepage "https://github.com/opspresso/romty"
-  version "0.52.0"
+  version "0.53.0"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/opspresso/romty/releases/download/v#{version}/romty_#{version}_darwin_arm64.tar.gz"
-      sha256 "98a51ae273d01ea5b9e254de781bb706fd58f0aa14016463e16ebb4a1157222b"
+      sha256 "2c4ed1374764a01135c5383b97bb95de7a85c35995f4c5fb5e363afb70e8c74d"
     else
       url "https://github.com/opspresso/romty/releases/download/v#{version}/romty_#{version}_darwin_amd64.tar.gz"
-      sha256 "d87010ebd212875233c2016d20a958a46d38c3ccf038e11b524addc85ef87a77"
+      sha256 "a825207177d49a01895a05755efa4a22ee2c39b3a5bd364aa5ff254a9adb23a5"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/opspresso/romty/releases/download/v#{version}/romty_#{version}_linux_arm64.tar.gz"
-      sha256 "8081197b6db75816aef2ea020944c64d6015f2747d58a3cd6fe1c179dd1bafe5"
+      sha256 "2eb0169c60e5611d5e2dc157ee4487af6bd4c7e3b820467ee03e745f73805e17"
     else
       url "https://github.com/opspresso/romty/releases/download/v#{version}/romty_#{version}_linux_amd64.tar.gz"
-      sha256 "98c7a8ee670e8d864714edf72a99e78ae22cafead73798751b369fd6e7b601c0"
+      sha256 "657f357c1dc751e7ba9d947d5ca49650913491bf991298988ad68a02e43eb8a6"
     end
   end
 
